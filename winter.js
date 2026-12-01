@@ -1,6 +1,6 @@
 /* Christmas snow. Keep this file byte-identical in anthonyjctsg.com and ctsg-htx.com.
  *
- * The inline script in each page's <head> adds html.winter from Dec 1 to Dec 31
+ * The inline script in each page's <head> adds html.winter from Dec 1 to Jan 1
  * (or with ?season=winter, and never with ?season=off), and the site's stylesheet
  * holds the holiday colours. This only adds a flurry of snow that drifts down once
  * when the page opens and then removes itself, so nothing keeps animating.

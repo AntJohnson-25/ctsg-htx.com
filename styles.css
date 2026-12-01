@@ -583,7 +583,7 @@ html{scroll-behavior:smooth}
 .consent{display:flex;align-items:flex-start;gap:11px;margin-top:20px;font-size:13.5px;line-height:1.55;color:var(--muted);cursor:pointer}
 .consent input{flex:none;width:19px;height:19px;margin:2px 0 0;accent-color:var(--blue)}
 @media(max-width:640px){.review-card.is-featured{padding:32px 24px 26px}.review-grid{margin-top:32px}.reviews{padding:54px 0 48px}.star-input label{font-size:42px}}
-/* ===== Christmas / winter theme, Dec 1 to Dec 31: the inline script in each page's <head> adds html.winter by
+/* ===== Christmas / winter theme, Dec 1 through New Year's Day: the inline script in each page's <head> adds html.winter by
    date (?season=winter or ?season=off previews it any day); out of season none of this matches. Snow comes from
    winter.js (--snow/--snow-glow tint it so it shows on these light pages). Holly red keeps white text and the
    eyebrows on snow-white above 4.5:1; pine green carries the dark sections. ===== */
