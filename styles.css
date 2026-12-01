@@ -583,4 +583,23 @@ html{scroll-behavior:smooth}
 .consent{display:flex;align-items:flex-start;gap:11px;margin-top:20px;font-size:13.5px;line-height:1.55;color:var(--muted);cursor:pointer}
 .consent input{flex:none;width:19px;height:19px;margin:2px 0 0;accent-color:var(--blue)}
 @media(max-width:640px){.review-card.is-featured{padding:32px 24px 26px}.review-grid{margin-top:32px}.reviews{padding:54px 0 48px}.star-input label{font-size:42px}}
+/* ===== Christmas / winter theme, Dec 1 to Dec 31: the inline script in each page's <head> adds html.winter by
+   date (?season=winter or ?season=off previews it any day); out of season none of this matches. Snow comes from
+   winter.js (--snow/--snow-glow tint it so it shows on these light pages). Holly red keeps white text and the
+   eyebrows on snow-white above 4.5:1; pine green carries the dark sections. ===== */
+html.winter{--paper:#f2f6f9;--line:#d5e0e6;--blue:#a81d2b;--deep-blue:#1c4a34;--snow:#9fbfe2;--snow-glow:rgba(24,56,98,.9)}
+html.winter{--teal:#1f7a4a;--teal-ink:#17603a;--gold:#e0a91f;--gold-ink:#8a6400;--coral:#c8283a;--coral-ink:#a01f2e;--g2:#1f8a52}
+html.winter .location-dot{width:12px;height:12px;border-radius:0;background:var(--blue);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9 3.5l3 3 3-3M9 20.5l3-3 3 3M3.6 10.6l4.1-1.1-1.1-4.1M20.4 13.4l-4.1 1.1 1.1 4.1M3.6 13.4l4.1 1.1-1.1 4.1M20.4 10.6l-4.1-1.1 1.1-4.1'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9 3.5l3 3 3-3M9 20.5l3-3 3 3M3.6 10.6l4.1-1.1-1.1-4.1M20.4 13.4l-4.1 1.1 1.1 4.1M3.6 13.4l4.1 1.1-1.1 4.1M20.4 10.6l-4.1-1.1 1.1-4.1'/%3E%3C/svg%3E") center/contain no-repeat}
+html.winter .brand::after{content:"";width:36px;height:36px;flex-shrink:0;background:url("wreath.svg") center/contain no-repeat}
+html.winter #main-nav .nav-cta{border-color:#e2b9bd}
+html.winter #main-nav .nav-cta:hover{border-color:var(--blue)}
+html.winter .approach{background:var(--deep-blue)}
+html.winter .approach-intro .eyebrow,html.winter .step-label,html.winter .ownership-note p{color:#d8f0e0}
+html.winter .approach-intro h2>span{color:#ffb3ba}
+html.winter .approach-intro>p:last-of-type,html.winter .rhythm-step p{color:#eef8f1}
+html.winter .pricing{background:#e7f0ea}
+html.winter .contact{background:#f8fbfc}
+html.winter .site-footer{background:#10261b;color:#dcebe1}
+html.winter .footer-main>p{color:#b5cfbe}
+html.winter .footer-bottom{color:#a9c4b2}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}*,*:before,*:after{animation:none!important;transition:none!important}}

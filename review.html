@@ -11,7 +11,9 @@
   <link rel="icon" href="https://ctsg-htx.com/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="https://ctsg-htx.com/favicon-48.png" sizes="48x48" type="image/png">
   <link rel="apple-touch-icon" href="https://ctsg-htx.com/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=28">
+  <!-- Christmas theme, Dec 1 to Dec 31 (styles.css + winter.js). ?season=winter or ?season=off previews it on any day. -->
+  <script>(function () { var q = /[?&]season=(winter|off)/.exec(location.search), m = new Date().getMonth(); if (q ? q[1] === 'winter' : m === 11) { document.documentElement.classList.add('winter'); } }());</script>
+  <link rel="stylesheet" href="styles.css?v=29">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -72,5 +74,6 @@
     <div class="shell footer-bottom"><p>&copy; 2026 Calamity Technology Solutions Group, LLC</p><p><a href="privacy.html">Privacy and data handling</a></p><p>Sugar Land, Texas</p></div>
   </footer>
   <script src="reviews.js?v=2" defer></script>
+  <script src="winter.js?v=1" defer></script>
 </body>
 </html>
