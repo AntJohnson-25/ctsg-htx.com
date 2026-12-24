@@ -173,7 +173,7 @@
                 status.className = 'form-status is-ok';
             }).catch(function () {
                 submit.disabled = false;
-                fail('Something went wrong sending that. Please try again, or email charles2025business@gmail.com.');
+                fail('Something went wrong sending that. Please try again, or email acjohnson@ctsg-htx.com.');
             });
         });
     }
