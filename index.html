@@ -26,8 +26,6 @@
 <meta name="theme-color" content="#13294B">
 <link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<!-- Christmas theme, Dec 1 through New Year's Day (winter CSS below + winter.js). ?season=winter or ?season=off previews it on any day. -->
-<script>(function () { var q = /[?&]season=(winter|off)/.exec(location.search), d = new Date(), m = d.getMonth(); if (q ? q[1] === 'winter' : m === 11 || (m === 0 && d.getDate() === 1)) { document.documentElement.classList.add('winter'); } }());</script>
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="alternate" type="text/plain" href="llms.txt" title="Plain-text summary for AI assistants">
 <script type="application/ld+json">
@@ -257,21 +255,6 @@ footer{background:#0D1F3A;color:var(--on-navy);padding:44px 0;font-size:15px}
   nav a:not(.button){display:none}
   .form-row{grid-template-columns:1fr}
 }
-
-/* ===== Christmas theme, Dec 1 through New Year's Day (html.winter is set by the head script). Same holly red and
-   pine green as the live site: red accents on light sections, pine for the dark sections, pink-red on pine. ===== */
-html.winter{--navy:#1c4a34;--navy-2:#24573f;--navy-3:#2f6a4e;--orange:#b3202e;--orange-dk:#a81d2b;
-  --cream:#f2f6f9;--paper:#fbfdfe;--line:#d5e0e6;--on-navy:#d8ebdf;--snow:#9fbfe2;--snow-glow:rgba(24,56,98,.9)}
-html.winter .site-header{background:rgba(242,246,249,.94)}
-html.winter .brand::after{content:"";width:36px;height:36px;flex-shrink:0;background:url("wreath.svg") center/contain no-repeat}
-html.winter .button,html.winter nav .button{color:#fff}
-html.winter .button.ghost{color:#F7F4EE}
-html.winter .button:hover{box-shadow:0 10px 24px rgba(179,32,46,.3)}
-html.winter .hero::after{background:radial-gradient(circle,rgba(255,179,186,.18),rgba(255,179,186,0) 65%)}
-html.winter .hero .eyebrow,html.winter .hero h1 span,html.winter .contact .eyebrow,html.winter .contact .mail a,
-html.winter .offer.hi .tag,html.winter .offer.hi .from b{color:#ffb3ba}
-html.winter footer{background:#10261b;color:#b5cfbe}
-html.winter .form-status.is-error{color:#ffb3ba}
 </style>
 </head>
 <body>
@@ -413,6 +396,5 @@ html.winter .form-status.is-error{color:#ffb3ba}
 </script>
 <script src="https://ctsg-htx.com/ctsg-data.js" defer></script>
 <script src="https://ctsg-htx.com/contact.js" defer></script>
-<script src="winter.js?v=1" defer></script>
 </body>
 </html>
